@@ -1,10 +1,18 @@
 # Location
 
-The configuration file is located at `$XDG_CONFIG_HOME/anypaste.conf`, or, if `$XDG_CONFIG_HOME` is not set, `$HOME/.config/anypaste.conf` (this is usually the case). It is created automatically the first time you run anypaste, with default plugins enabled.
+The configuration file is usually located at `~/.config/anypaste.conf`, and is created automatically the first time you run Anypaste.
+
+Technically, it's at `$XDG_CONFIG_HOME/anypaste.conf`, or at `$HOME/.config/anypaste.conf` if `$XDG_CONFIG_HOME` is not set.
 
 # Syntax
 
-The configuration file is loaded with `source`, so it is basically a mini bash script that just sets shell variables. For arrays, use `array_name=('elt1' 'elt2' 'elt3')`, and for normal variables, use `var_name='value'`. If you have configuration options that need to be made available to plugins (such as API keys or passwords), put `export` before the variable name, for example `export var_name='value'`. If you don't specify `export`, Anypaste Core can still view the variable, but plugins can't.
+Strings and Numbers: `export var_name='value'`
+
+Arrays: `export arr_name=('val1' 'val2' 'val3')`
+
+Comments: `# Comment here`
+
+Any configuration options that need to be read by plugins (such as authentication details) need to have `export`. The only options which don't need `export` are ones read directly by Anypaste Core. **Basically, everything but `ap_plugins` needs `export`**
 
 # Important Options
 
@@ -18,4 +26,6 @@ ap_plugins=(
 )
 ```
 
-Then the plugins `gfycat`, `sendvid`, and `tinyimg` would be enabled, and, for example, if `gfycat` and `sendvid` were both compatible for a certain file, `gfycat` would be selected because it's listed first in the file.
+and you tried to upload a video, both gfycat and sendvid would be compatible. Gfycat would be selected for uploading because it's listed first. If gfycat failed, it would still fall back to sendvid.
+
+Many plugins need authentication (such as API keys or user/password pairs) in order to function, or have configuration options that change how they work. Head to the plugin page to see how those work.
