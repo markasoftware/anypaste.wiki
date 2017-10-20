@@ -9,7 +9,7 @@ This is a comprehensive list of plugins in Anypaste, both built-in and third-par
 
 # Videos
 
-### Streamable
+## Streamable
 
 **This is a built-in plugin**
 
@@ -94,3 +94,17 @@ Even simpler image uploading site. Direct links only, tighter max file size than
 **Configuration:** None
 
 # Audio
+
+### Instaud.io
+
+**This is a built-in plugin**
+
+Simple, authentication-less audio hosting.
+
+**Exact plugin name:** `instaudio`
+
+**Host homepage:** https://instaud.io/
+
+**Authentication:** None
+
+**Configuration:** None
