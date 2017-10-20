@@ -18,4 +18,4 @@ ap_plugins=(
 )
 ```
 
-Then the plugins `gfycat`, `sendvid`, and `tinyimg` would be enabled, and, for example, if `gfycat` and `sendvid` were both compatible for a certain file, `gfycat` would be selected first because it's listed first in the file.
+Then the plugins `gfycat`, `sendvid`, and `tinyimg` would be enabled, and, for example, if `gfycat` and `sendvid` were both compatible for a certain file, `gfycat` would be selected because it's listed first in the file.
