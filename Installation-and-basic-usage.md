@@ -8,7 +8,7 @@ You could also get the `anypaste` executable from the git repo.
 
 ## Updating
 
-Just download the file again and overwrite the old one. It's not rocket science.
+Just download `anypaste` again and overwrite the old file. If new built-in plugins have been added in a release, you will need to add these to your configuration file before you can use them. If you haven't modified your configuration file, it's safe to just delete it when you update, and anypaste will automatically create a new one.
 
 # Basic Usage
 
