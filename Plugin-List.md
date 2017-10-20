@@ -1,11 +1,11 @@
 This is a comprehensive list of plugins in Anypaste, both built-in and third-party. If we're missing a plugin on this list, [create an issue](https://github.com/markasoftware/anypaste/issues/new)
 
 **Contents:**
-* [Videos](#Videos)
-* [Images](#Images)
-* [Audio](#Audio)
-* [Documents](#Documents)
-* [Plain Text](#Plain-Text)
+* [Videos](#videos)
+* [Images](#images)
+* [Audio](#audio)
+* [Documents](documents)
+* [Plain Text](#plain-text)
 
 # Videos
 
